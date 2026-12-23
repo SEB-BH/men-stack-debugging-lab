@@ -1,0 +1,24 @@
+import "https://pages.git.generalassemb.ly/modular-curriculum-all-courses/universal-resources-internal/static/v2/pkl/template.pkl" as Template
+
+// Add microlessons here, in the order they should be delivered
+
+setup = new Template.Microlesson {
+  friendlyName = "Setup"
+  dirName = "setup"
+  skill = "Clone and configure a MEN stack app"
+  learningObjective = "Set up the app and initialize a new GitHub repository."
+  estimatedDeliveryTimeInMinutes = 15
+  type = "Content"
+  videoUrl = ""
+}
+
+exercise = new Template.Microlesson {
+  friendlyName = "Exercise"
+  dirName = "exercise"
+  skill = "Debug MEN stack applications"
+  learningObjective = "Find and fix common MEN stack bugs."
+  estimatedDeliveryTimeInMinutes = 50
+  type = "Content"
+  videoUrl = ""
+}
+
