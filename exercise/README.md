@@ -155,28 +155,8 @@ Click **Edit**.
 
 - [ ] The Edit Ticket form loads with the correct data.
 
-### Bug 8: Changes do not save
 
-Change the description to:
-
-`The printer is connected but still does not print.`
-
-Click **Save Changes**.
-
-**Expected:** You return to the Show page and see the updated description.
-
-**Problem:** The browser shows `Cannot PATCH /tickets/...`.
-
-<details>
-<summary>💡 Hint</summary>
-<p>Compare the Edit form's <code>_method</code> query parameter with the HTTP method used in the update route.</p>
-</details>
-
-After fixing it, open Edit again and submit your changes.
-
-- [ ] The updated description appears.
-
-### Bug 9: Delete does not work
+### Bug 8: Delete does not work
 
 Click **Delete** on the ticket's Show page.
 
@@ -210,7 +190,7 @@ git commit -m "Fix ticket feature bugs"
 
 The Knowledge Base is a shared collection of articles. Unlike tickets, articles do not have an owner.
 
-### Bug 10: The Knowledge Base does not load
+### Bug 9: The Knowledge Base does not load
 
 Click **Knowledge Base** in the navbar.
 
@@ -225,7 +205,7 @@ Click **Knowledge Base** in the navbar.
 
 - [ ] The Knowledge Base list loads.
 
-### Bug 11: The New Article form does not render
+### Bug 10: The New Article form does not render
 
 Click **New Article**.
 
@@ -240,7 +220,7 @@ Click **New Article**.
 
 - [ ] The New Article form loads.
 
-### Bug 12: Create Article redirects to a missing page
+### Bug 11: Create Article redirects to a missing page
 
 Create an article using the following information:
 
@@ -267,7 +247,7 @@ Visit `http://localhost:3000/articles` directly. Is your article already there?
 
 - [ ] The first article exists. After the fix, creating a second article redirects to the Knowledge Base correctly.
 
-### Bug 13: The Edit Article page does not open
+### Bug 12: The Edit Article page does not open
 
 Click **View Article** on the first article. Then click **Edit**.
 
