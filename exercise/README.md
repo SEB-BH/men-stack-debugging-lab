@@ -273,24 +273,7 @@ git add .
 git commit -m "Fix article feature bugs"
 ```
 
-## Part 3: Final testing
-
-Make sure the app works the way it should before submitting.
-
-| Test | Done |
-| --- | --- |
-| Sign up, sign in, sign out and visit Dashboard | ☐ |
-| Create, view, edit and delete a ticket | ☐ |
-| Create, view, edit and delete an article | ☐ |
-| The ticket's owner username is displayed | ☐ |
-
-### Test with two users
-
-1. Sign in as your first user. Create a ticket. Open its Show page and copy the URL.
-2. Sign out. Sign up as a second user (for example, `sara`).
-3. Visit the first user's ticket using its URL. You should be able to view it but not see Edit or Delete buttons.
-4. Add `/edit` to the end of that ticket's URL. The app should tell you that only the owner can do this.
-5. Open any existing article in Knowledge Base. You should be able to edit it, even though it was created by the first user.
+## 🎉 You did it!
 
 ### Submit
 
