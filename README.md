@@ -17,11 +17,3 @@ Your job is to get the app working. You do not need to build new features.
 | [Exercise](./exercise/README.md) | Find and fix bugs in routes, controllers, models and EJS views |
 
 **Estimated time:** 60–75 minutes, including setup.
-
-## Submission
-
-Send us the link to your GitHub repository when you've completed the lab.
-
-## Internal
-
-- [Instructor guide](./internal-resources/instructor-guide.md)

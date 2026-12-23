@@ -9,10 +9,10 @@
 
 Open Git Bash (Windows) or Terminal (Mac). Navigate to the folder where you keep your labs.
 
-Clone the starter repository using the link provided by your instructor:
+Clone the [starter repository](https://github.com/SEB-PT-10/service-desk-starter) using the link provided:
 
 ```bash
-git clone REPLACE_WITH_STARTER_REPO_URL service-desk-debugging-lab
+git clone https://github.com/SEB-PT-10/service-desk-starter service-desk-debugging-lab
 cd service-desk-debugging-lab
 code .
 ```
@@ -53,13 +53,6 @@ Copy the generated string and paste it after `SESSION_SECRET=`.
 
 ## 4. Create your own Git history
 
-Before removing the existing Git history, run:
-
-```bash
-pwd
-git status
-```
-
 Make sure you are inside the cloned **service-desk-debugging-lab** folder.
 
 Remove the starter repository's Git history and initialize a new repository:
@@ -69,13 +62,7 @@ rm -rf .git
 git init
 ```
 
-Check that Git is ignoring your `.env` file:
-
-```bash
-git check-ignore .env
-```
-
-You should see `.env` in the output. If you don't, stop and check your `.gitignore` before continuing.
+Make your first commit:
 
 ```bash
 git add .
@@ -107,8 +94,6 @@ Refresh your GitHub page. Confirm that your files are there but `.env` is not.
 nodemon server.js
 ```
 
-If you do not have nodemon installed, you can use `npx nodemon server.js`.
-
 Wait until you see the server and MongoDB connection messages in the terminal.
 
 Open [http://localhost:3000](http://localhost:3000).
@@ -128,5 +113,3 @@ If any of these steps fail, check your setup and environment variables before st
 <!-- Instructor: pause here to confirm everyone can sign in and connect to MongoDB. -->
 
 Leave yourself signed in.
-
-[Continue to the exercise](../exercise/README.md)
